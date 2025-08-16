@@ -1,0 +1,14 @@
+# data (large, local-only)
+DATA602_datasets/
+*.csv
+*.parquet
+
+# macOS cruft
+.DS_Store
+
+# notebooks / python cruft
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.log
+
