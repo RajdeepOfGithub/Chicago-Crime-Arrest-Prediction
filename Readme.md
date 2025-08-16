@@ -9,10 +9,13 @@ Predict whether an **arrest** will occur for a reported crime in Chicago by comb
 
 1) **Place data**
 
-DATA602_datasets/
-├─ Census_Data_-_Selected_socioeconomic_indicators_in_Chicago__2008___2012_20250408.csv
-├─ Chicago_Crimes_2008_to_2011.csv
-└─ Chicago_Crimes_2012_to_2017.csv
+Datasets:
+
+- Census_Data_-_Selected_socioeconomic_indicators_in_Chicago__2008___2012_20250408.csv
+
+- Chicago_Crimes_2008_to_2011.csv
+
+- Chicago_Crimes_2012_to_2017.csv
 
 2) **Create environment**
 ```bash
@@ -21,8 +24,8 @@ pip install -r requirements.txt
 
 # or minimal set
 pip install pandas numpy scikit-learn scipy lightgbm xgboost joblib pyarrow matplotlib
-
-	3.	Run the notebook
+```
+3.	Run the notebook
 	•	Open Final.ipynb and run it. 
  It will:
 	•	load, clean, and join datasets,
